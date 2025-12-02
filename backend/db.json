@@ -1,0 +1,25 @@
+{
+  "rooms": [
+    { "id": 1, "name": "Laboratório 01", "deviceId": "ESP32-A1", "active": true },
+    { "id": 2, "name": "Sala 10", "deviceId": "ESP32-B2", "active": true }
+  ],
+
+  "alerts": [
+    {
+      "roomId": 1,
+      "tMin": 22,
+      "tMax": 30,
+      "uMin": 35,
+      "uMax": 70
+    }
+  ],
+
+  "readings": [
+    {
+      "roomId": 1,
+      "temperature": 29.4,
+      "humidity": 41,
+      "timestamp": "2025-12-01T13:20:00"
+    }
+  ]
+}

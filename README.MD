@@ -1,0 +1,1 @@
+Abra um terminal primeiro, depois use cd backend, após isso pode iniciar o server, node server.js, depois cria um novo terminal, cd mobile, e por fim npx expo start, lembrar de olhar o api.js antes que ta na pasta mobile, la vai ter uma explicação que é necessária fazer, depois disso vai da pra iniciar o projeto todo
