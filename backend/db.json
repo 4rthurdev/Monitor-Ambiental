@@ -1,25 +1,49 @@
 {
   "rooms": [
     { "id": 1, "name": "Laboratório 01", "deviceId": "ESP32-A1", "active": true },
-    { "id": 2, "name": "Sala 10", "deviceId": "ESP32-B2", "active": true }
+    { "id": 2, "name": "Laboratório 02", "deviceId": "ESP32-B2", "active": true },
+    { "id": 3, "name": "Laboratório 03", "deviceId": "ESP32-B3", "active": true },
+    { "id": 4, "name": "Laboratório 04", "deviceId": "ESP32-B4", "active": true },
+    { "id": 5, "name": "Laboratório 05", "deviceId": "ESP32-B2", "active": true },
+    { "id": 6, "name": "Laboratório 06", "deviceId": "ESP32-B6", "active": true }
   ],
 
   "alerts": [
-    {
-      "roomId": 1,
-      "tMin": 22,
-      "tMax": 30,
-      "uMin": 35,
-      "uMax": 70
-    }
+    { "roomId": 1, "tMin": 22, "tMax": 30, "uMin": 35, "uMax": 70 },
+    { "roomId": 2, "tMin": 22, "tMax": 30, "uMin": 35, "uMax": 70 },
+    { "roomId": 3, "tMin": 20, "tMax": 28, "uMin": 30, "uMax": 60 },
+    { "roomId": 4, "tMin": 21, "tMax": 29, "uMin": 40, "uMax": 55 },
+    { "roomId": 5, "tMin": 22, "tMax": 30, "uMin": 35, "uMax": 70 },
+    { "roomId": 6, "tMin": 23, "tMax": 26, "uMin": 35, "uMax": 65 }
+  ],
+
+  "alertsEvents": [
+    { "roomId": 2, "metric": "temperature", "type": "high", "status": "open", "openedAt": "2025-12-02T10:15:00", "lastTimestamp": "2025-12-02T10:15:00", "value": 45, "threshold": 30 },
+    { "roomId": 2, "metric": "humidity", "type": "high", "status": "open", "openedAt": "2025-12-02T10:15:00", "lastTimestamp": "2025-12-02T10:15:00", "value": 75, "threshold": 70 },
+    { "roomId": 3, "metric": "temperature", "type": "low", "status": "open", "openedAt": "2025-12-02T10:20:00", "lastTimestamp": "2025-12-02T10:20:00", "value": 18, "threshold": 20 },
+    { "roomId": 3, "metric": "humidity", "type": "low", "status": "open", "openedAt": "2025-12-02T10:20:00", "lastTimestamp": "2025-12-02T10:20:00", "value": 25, "threshold": 30 },
+    { "roomId": 4, "metric": "humidity", "type": "high", "status": "open", "openedAt": "2025-12-02T10:25:00", "lastTimestamp": "2025-12-02T10:25:00", "value": 58, "threshold": 55 },
+    { "roomId": 6, "metric": "temperature", "type": "high", "status": "open", "openedAt": "2025-12-02T10:35:00", "lastTimestamp": "2025-12-02T10:35:00", "value": 27.5, "threshold": 26 },
+    { "roomId": 1, "metric": "temperature", "type": "high", "status": "closed", "openedAt": "2025-12-01T11:50:00", "lastTimestamp": "2025-12-01T12:00:00", "closedAt": "2025-12-01T12:00:00", "value": 29.8, "threshold": 30 }
   ],
 
   "readings": [
-    {
-      "roomId": 1,
-      "temperature": 29.4,
-      "humidity": 41,
-      "timestamp": "2025-12-01T13:20:00"
-    }
+    { "roomId": 1, "temperature": 26.0, "humidity": 45, "timestamp": "2025-12-02T09:00:00" },
+    { "roomId": 1, "temperature": 29.4, "humidity": 41, "timestamp": "2025-12-02T10:00:00" },
+
+    { "roomId": 2, "temperature": 28.0, "humidity": 60, "timestamp": "2025-12-02T08:30:00" },
+    { "roomId": 2, "temperature": 45.0, "humidity": 75, "timestamp": "2025-12-02T10:15:00" },
+
+    { "roomId": 3, "temperature": 22.0, "humidity": 35, "timestamp": "2025-12-02T08:50:00" },
+    { "roomId": 3, "temperature": 18.0, "humidity": 25, "timestamp": "2025-12-02T10:20:00" },
+
+    { "roomId": 4, "temperature": 24.0, "humidity": 50, "timestamp": "2025-12-02T09:10:00" },
+    { "roomId": 4, "temperature": 27.0, "humidity": 58, "timestamp": "2025-12-02T10:25:00" },
+
+    { "roomId": 5, "temperature": 23.5, "humidity": 48, "timestamp": "2025-12-02T09:30:00" },
+    { "roomId": 5, "temperature": 24.0, "humidity": 50, "timestamp": "2025-12-02T10:30:00" },
+
+    { "roomId": 6, "temperature": 24.0, "humidity": 40, "timestamp": "2025-12-02T09:40:00" },
+    { "roomId": 6, "temperature": 27.5, "humidity": 40, "timestamp": "2025-12-02T10:35:00" }
   ]
 }

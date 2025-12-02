@@ -19,7 +19,11 @@ export default function ConfigAlert() {
   }, []);
 
   function save() {
-    api.post("/alerts", { roomId: Number(id), ...config });
+    const tMin = Number(config.tMin);
+    const tMax = Number(config.tMax);
+    const uMin = Number(config.uMin);
+    const uMax = Number(config.uMax);
+    api.post("/alerts", { roomId: Number(id), tMin, tMax, uMin, uMax });
   }
 
   return (
